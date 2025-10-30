@@ -1,0 +1,1 @@
+import{k as n,m as a,r as s,o as u,c as m,b as p}from"./@vue-Cjd4NL09.js";const r={class:"layout-pd"},c=n({name:"menu121"}),f=n({...c,setup(_){const e=a("");return(d,o)=>{const t=s("el-input");return u(),m("div",r,[p(t,{modelValue:e.value,"onUpdate:modelValue":o[0]||(o[0]=l=>e.value=l),placeholder:"menu121：请输入内容测试路由缓存"},null,8,["modelValue"])])}}});export{f as default};
